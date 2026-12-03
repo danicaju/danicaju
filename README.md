@@ -31,4 +31,4 @@ I build tools I would use myself, and the occasional odd experiment, like contro
 - Frameworks and UI: `Flutter` `React` `Qt`
 - Infrastructure: `Cloudflare Workers` `Cloudflare Pages` `GitHub Actions` `Supabase` `Git` `Linux` `LaTeX`
 
-[Website](https://danicaju.github.io) · [STEP-BY-STEP LD](https://stepbystepld.danicaju.workers.dev/) · [Email](mailto:danicaju20@gmail.com)
+[Website](https://danicaju.github.io) · [Email](mailto:danicaju20@gmail.com)

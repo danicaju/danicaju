@@ -11,13 +11,13 @@ I build tools I would use myself, and the occasional odd experiment, like contro
 
 ## Selected projects
 
-> ### [STEP-BY-STEP LD](https://stepbystepld.danicaju.workers.dev/)
+> ### [STEP-BY-STEP LD](https://stepbystepld.pages.dev/)
 > A scientific calculator that shows every step of a solution, with a scanner for exercises on paper.
 > It runs on Windows, macOS, Linux and the web. Android is in closed testing.
 >
 > `Flutter` `Cloudflare Workers` `Desktop / Web / Android`
 >
-> [Website](https://stepbystepld.danicaju.workers.dev/) · [Downloads](https://github.com/danicaju/stepbystepld-releases)
+> [Website](https://stepbystepld.pages.dev/) · [Downloads](https://github.com/danicaju/stepbystepld-releases)
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
